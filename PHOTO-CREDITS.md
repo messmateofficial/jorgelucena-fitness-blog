@@ -11,8 +11,8 @@ Stock photos are free to use commercially under the Pexels License (https://www.
 | Rutina para principiantes, in-post (barbell plate) | 31616776 | https://www.pexels.com/photo/green-weight-plate-on-barbell-at-gym-31616776/ |
 | Marine PFT plan, in-post (obstacle wall) | 18921591 | https://www.pexels.com/photo/soldiers-climbing-wooden-wall-18921591/ |
 | Marine PFT plan, in-post (running track) | 31756484 | https://www.pexels.com/photo/running-shoes-on-track-with-distances-marked-31756484/ |
-| Sleep post, cover (bed, morning light) | 28513847 | https://www.pexels.com/photo/cozy-morning-sunlight-on-a-tidy-bed-28513847/ |
-| Sleep post, in-post (tea) | 30633952 | https://www.pexels.com/photo/elegant-cup-of-tea-by-a-window-30633952/ |
+| Sleep post, cover (woman stretching forward on a gym floor) | 8520041 | https://www.pexels.com/photo/a-man-stretching-8520041/ |
+| Sleep post, in-post (man foam rolling) | 4804297 | https://www.pexels.com/photo/man-lying-on-foam-roller-with-his-eyes-closed-4804297/ |
 | Meal plan post, cover (meal prep container) | 30635713 | https://www.pexels.com/photo/healthy-meal-prep-with-chicken-and-broccoli-30635713/ |
 | Meal plan post, in-post (avocado toast) | 33009983 | https://www.pexels.com/photo/healthy-breakfast-with-avocado-and-eggs-33009983/ |
 | Site and category share image (barbell plate) | 35469930 | https://www.pexels.com/photo/close-up-of-barbell-plate-in-modern-gym-35469930/ |
