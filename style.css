@@ -50,3 +50,16 @@ figure.photo figcaption{color:var(--mute);font-size:14px;text-align:center;margi
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 figure.hero-photo img{max-height:none}
 @media(max-width:560px){nav.top{gap:12px;font-size:13px}nav.top a:nth-child(3){display:none}.btn{padding:10px 16px}}
+
+/* v3 */
+.card-photo{display:grid;grid-template-columns:240px minmax(0,1fr);padding:0;overflow:hidden}
+.card-photo img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:50% 35%;display:block;background:var(--char)}
+.card-photo .card-body{display:flex;flex-direction:column;justify-content:center;padding:22px}
+.related .card-photo{grid-template-columns:130px minmax(0,1fr)}
+.related .card-photo img{height:auto}.related .card-body p{display:none}.related .card-body{padding:16px}.related .card-body h3{font-size:17px}
+figure.hero-photo{margin:24px auto}
+figure.hero-photo img{width:min(100%,440px);height:auto;aspect-ratio:9/16;object-fit:cover;max-height:none;margin:0 auto}
+figure.inline img{width:min(100%,520px);height:auto;aspect-ratio:4/5;object-fit:cover;max-height:none;margin:0 auto}
+figure.ba img{width:min(100%,713px);height:auto;aspect-ratio:713/571;object-fit:cover;max-height:none;margin:0 auto}
+.note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;padding:12px 16px;margin:18px 0;font-size:15px!important;line-height:1.5;color:var(--mute)}.note strong{color:#fff}
+@media(max-width:719px){.card-photo{grid-template-columns:112px minmax(0,1fr)}.card-photo .card-body{padding:14px}.card-photo .card-body p{display:none}.card-photo .card-body h3{font-size:16px}.related .card-photo{grid-template-columns:112px minmax(0,1fr)}}

@@ -1,0 +1,20 @@
+# Photo credits
+
+Jorge's own photos (used with his permission, each once): trail-hike, gym-tank, gym-physique, marine-gym, before-after.
+
+Stock photos are free to use commercially under the Pexels License (https://www.pexels.com/license/), no attribution required. Full-resolution originals were downloaded and resized locally; nothing is hotlinked. Originals are kept in blog-src/stock-originals/ on the box (not deployed).
+
+| Slot | Pexels photo | Source URL |
+|---|---|---|
+| Other 23 Hours, in-post (meal prep containers) | 30635720 | https://www.pexels.com/photo/healthy-meal-prep-containers-with-rice-and-vegetables-30635720/ |
+| Beginner Gym Plan, in-post (dumbbell rack) | 16513599 | https://www.pexels.com/photo/shelves-with-dumbbells-16513599/ |
+| Rutina para principiantes, in-post (barbell plate) | 31616776 | https://www.pexels.com/photo/green-weight-plate-on-barbell-at-gym-31616776/ |
+| Marine PFT plan, in-post (obstacle wall) | 18921591 | https://www.pexels.com/photo/soldiers-climbing-wooden-wall-18921591/ |
+| Marine PFT plan, in-post (running track) | 31756484 | https://www.pexels.com/photo/running-shoes-on-track-with-distances-marked-31756484/ |
+| Sleep post, cover (bed, morning light) | 28513847 | https://www.pexels.com/photo/cozy-morning-sunlight-on-a-tidy-bed-28513847/ |
+| Sleep post, in-post (tea) | 30633952 | https://www.pexels.com/photo/elegant-cup-of-tea-by-a-window-30633952/ |
+| Meal plan post, cover (meal prep container) | 30635713 | https://www.pexels.com/photo/healthy-meal-prep-with-chicken-and-broccoli-30635713/ |
+| Meal plan post, in-post (avocado toast) | 33009983 | https://www.pexels.com/photo/healthy-breakfast-with-avocado-and-eggs-33009983/ |
+| Site and category share image (barbell plate) | 35469930 | https://www.pexels.com/photo/close-up-of-barbell-plate-in-modern-gym-35469930/ |
+
+Rule: every photo is used once. Stock photos are never presented as Jorge or as a client, and never as a before/after or a result.
