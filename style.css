@@ -40,3 +40,12 @@ figure.photo figcaption{color:var(--mute);font-size:14px;text-align:center;margi
 .card-photo img{width:100%;height:420px;object-fit:cover;object-position:50% 20%;display:block}
 .card-photo .card-body{display:block;padding:24px}
 @media(min-width:720px){.card-photo{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.card-photo img{height:100%}}
+
+/* v2 */
+.toc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:28px 0}.toc strong{color:#fff;font-size:14px;letter-spacing:.08em;text-transform:uppercase}.toc ol{margin:.6em 0 0;padding-left:1.2em}.toc li{font-size:16px;margin:.25em 0}
+.crumbs{font-size:13px;color:var(--mute);margin-bottom:10px}.crumbs a{color:var(--mute)}
+.faq h3{color:#fff}.faq{border-top:1px solid var(--line);margin-top:40px}
+.related h2{font-size:24px}.related .cards{margin:18px 0}.related .card-photo img{height:220px}
+.card .date{display:block;color:var(--mute);font-size:13px;margin-top:10px}.card .lang{color:var(--mute);margin-left:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+figure.hero-photo img{max-height:none}
