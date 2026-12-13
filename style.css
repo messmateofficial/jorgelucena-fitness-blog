@@ -49,3 +49,4 @@ figure.photo figcaption{color:var(--mute);font-size:14px;text-align:center;margi
 .card .date{display:block;color:var(--mute);font-size:13px;margin-top:10px}.card .lang{color:var(--mute);margin-left:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 figure.hero-photo img{max-height:none}
+@media(max-width:560px){nav.top{gap:12px;font-size:13px}nav.top a:nth-child(3){display:none}.btn{padding:10px 16px}}
