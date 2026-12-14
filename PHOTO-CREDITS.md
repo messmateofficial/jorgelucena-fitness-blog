@@ -15,6 +15,8 @@ Stock photos are free to use commercially under the Pexels License (https://www.
 | Sleep post, in-post (man foam rolling) | 4804297 | https://www.pexels.com/photo/man-lying-on-foam-roller-with-his-eyes-closed-4804297/ |
 | Meal plan post, cover (meal prep container) | 30635713 | https://www.pexels.com/photo/healthy-meal-prep-with-chicken-and-broccoli-30635713/ |
 | Meal plan post, in-post (avocado toast) | 33009983 | https://www.pexels.com/photo/healthy-breakfast-with-avocado-and-eggs-33009983/ |
+| Constancia (ES), cover (woman doing a push-up on a mat at home) | 7500437 | https://www.pexels.com/photo/woman-doing-push-up-on-a-yoga-mat-7500437/ |
+| Constancia (ES), in-post (man jogging on a city street at sunrise) | 37989946 | https://www.pexels.com/photo/man-jogging-on-an-urban-street-at-sunrise-37989946/ |
 | Site and category share image (barbell plate) | 35469930 | https://www.pexels.com/photo/close-up-of-barbell-plate-in-modern-gym-35469930/ |
 
 Rule: every photo is used once. Stock photos are never presented as Jorge or as a client, and never as a before/after or a result.
