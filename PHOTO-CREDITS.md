@@ -23,6 +23,9 @@ Stock photos are free to use commercially under the Pexels License (https://www.
 | 3-day full-body workout, cover + OG (woman setting up a barbell deadlift) | 14623740 | https://www.pexels.com/photo/a-woman-doing-a-deadlift-14623740/ |
 | 3-day full-body workout, in-post (man doing a one-arm dumbbell row) | 17210045 | https://www.pexels.com/photo/body-builder-during-training-at-gym-17210045/ |
 | 3-day full-body workout, in-post (man doing a push-up on a gym floor) | 38167587 | https://www.pexels.com/photo/man-performing-push-ups-in-a-gym-setting-38167587/ |
+| Bajar grasa y ganar músculo (ES), cover + OG (woman eating from a bowl on a mat in a gym, weight plates on shelves behind) | 6740516 | https://www.pexels.com/photo/6740516/ |
+| Bajar grasa y ganar músculo (ES), in-post (meal prep container with grilled fish, rice, broccoli and carrot) | 5860603 | https://www.pexels.com/photo/healthy-meal-packed-in-a-box-5860603/ |
+| Bajar grasa y ganar músculo (ES), in-post (man doing a barbell front squat in a gym) | 39214331 | https://www.pexels.com/photo/man-performing-squat-with-barbell-in-gym-39214331/ |
 | Site and category share image (barbell plate) | 35469930 | https://www.pexels.com/photo/close-up-of-barbell-plate-in-modern-gym-35469930/ |
 
 Rule: every photo is used once. Stock photos are never presented as Jorge or as a client, and never as a before/after or a result.
