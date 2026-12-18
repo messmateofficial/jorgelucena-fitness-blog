@@ -26,6 +26,9 @@ Stock photos are free to use commercially under the Pexels License (https://www.
 | Bajar grasa y ganar músculo (ES), cover + OG (woman eating from a bowl on a mat in a gym, weight plates on shelves behind) | 6740516 | https://www.pexels.com/photo/6740516/ |
 | Bajar grasa y ganar músculo (ES), in-post (meal prep container with grilled fish, rice, broccoli and carrot) | 5860603 | https://www.pexels.com/photo/healthy-meal-packed-in-a-box-5860603/ |
 | Bajar grasa y ganar músculo (ES), in-post (man doing a barbell front squat in a gym) | 39214331 | https://www.pexels.com/photo/man-performing-squat-with-barbell-in-gym-39214331/ |
+| Active recovery days, cover + OG (man doing a cross-body shoulder stretch in front of gym racks) | 6389890 | https://www.pexels.com/photo/a-man-stretching-at-the-gym-6389890/ |
+| Active recovery days, in-post (athlete doing a seated hamstring stretch on a gym mat) | 6295710 | https://www.pexels.com/photo/a-man-stretching-6295710/ |
+| Active recovery days, in-post (two women in activewear brisk walking on a park pathway) | 8539234 | https://www.pexels.com/photo/a-pair-of-women-in-active-wear-brisk-walking-on-walkway-8539234/ |
 | Site and category share image (barbell plate) | 35469930 | https://www.pexels.com/photo/close-up-of-barbell-plate-in-modern-gym-35469930/ |
 
 Rule: every photo is used once. Stock photos are never presented as Jorge or as a client, and never as a before/after or a result.
