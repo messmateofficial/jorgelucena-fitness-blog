@@ -29,6 +29,9 @@ Stock photos are free to use commercially under the Pexels License (https://www.
 | Active recovery days, cover + OG (man doing a cross-body shoulder stretch in front of gym racks) | 6389890 | https://www.pexels.com/photo/a-man-stretching-at-the-gym-6389890/ |
 | Active recovery days, in-post (athlete doing a seated hamstring stretch on a gym mat) | 6295710 | https://www.pexels.com/photo/a-man-stretching-6295710/ |
 | Active recovery days, in-post (two women in activewear brisk walking on a park pathway) | 8539234 | https://www.pexels.com/photo/a-pair-of-women-in-active-wear-brisk-walking-on-walkway-8539234/ |
+| Cómo registrar tus entrenamientos (ES), cover + OG (female fitness coach writing on a whiteboard in a gym while a male athlete watches) | 4944984 | https://www.pexels.com/photo/person-writing-on-a-whiteboard-at-the-gym-4944984/ |
+| Cómo registrar tus entrenamientos (ES), in-post (woman doing a one-arm dumbbell row on a bench in a gym) | 40021296 | https://www.pexels.com/photo/female-athlete-lifting-dumbbell-in-gym-40021296/ |
+| Cómo registrar tus entrenamientos (ES), in-post (man doing a seated dumbbell shoulder press in a gym) | 7289370 | https://www.pexels.com/photo/a-man-doing-a-dumbbell-shoulder-press-7289370/ |
 | Site and category share image (barbell plate) | 35469930 | https://www.pexels.com/photo/close-up-of-barbell-plate-in-modern-gym-35469930/ |
 
 Rule: every photo is used once. Stock photos are never presented as Jorge or as a client, and never as a before/after or a result.
