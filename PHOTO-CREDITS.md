@@ -32,6 +32,9 @@ Stock photos are free to use commercially under the Pexels License (https://www.
 | Cómo registrar tus entrenamientos (ES), cover + OG (female fitness coach writing on a whiteboard in a gym while a male athlete watches) | 4944984 | https://www.pexels.com/photo/person-writing-on-a-whiteboard-at-the-gym-4944984/ |
 | Cómo registrar tus entrenamientos (ES), in-post (woman doing a one-arm dumbbell row on a bench in a gym) | 40021296 | https://www.pexels.com/photo/female-athlete-lifting-dumbbell-in-gym-40021296/ |
 | Cómo registrar tus entrenamientos (ES), in-post (man doing a seated dumbbell shoulder press in a gym) | 7289370 | https://www.pexels.com/photo/a-man-doing-a-dumbbell-shoulder-press-7289370/ |
+| Morning workout routine, cover + OG (man in white cap lifting a kettlebell on green gym turf in a bright gym) | 4976935 | https://www.pexels.com/photo/a-man-exercising-with-a-kettlebell-4976935/ |
+| Morning workout routine, in-post (man doing an overhead shoulder and tricep stretch in a sunlit gym) | 4164449 | https://www.pexels.com/photo/man-stretching-at-a-gym-4164449/ |
+| Morning workout routine, in-post (focused athlete performing a single-leg kettlebell lift in a gym) | 39214359 | https://www.pexels.com/photo/focused-athlete-lifting-kettlebell-at-gym-39214359/ |
 | Site and category share image (barbell plate) | 35469930 | https://www.pexels.com/photo/close-up-of-barbell-plate-in-modern-gym-35469930/ |
 
 Rule: every photo is used once. Stock photos are never presented as Jorge or as a client, and never as a before/after or a result.
