@@ -35,6 +35,9 @@ Stock photos are free to use commercially under the Pexels License (https://www.
 | Morning workout routine, cover + OG (man in white cap lifting a kettlebell on green gym turf in a bright gym) | 4976935 | https://www.pexels.com/photo/a-man-exercising-with-a-kettlebell-4976935/ |
 | Morning workout routine, in-post (man doing an overhead shoulder and tricep stretch in a sunlit gym) | 4164449 | https://www.pexels.com/photo/man-stretching-at-a-gym-4164449/ |
 | Morning workout routine, in-post (focused athlete performing a single-leg kettlebell lift in a gym) | 39214359 | https://www.pexels.com/photo/focused-athlete-lifting-kettlebell-at-gym-39214359/ |
+| Daily protein goal, cover + OG (cutting board with sliced grilled chicken, broccoli, avocado and pickled onions) | 34742001 | https://www.pexels.com/photo/healthy-meal-prep-with-chicken-and-vegetables-34742001/ |
+| Daily protein goal, in-post (bowl with eggs, avocado and smoked salmon) | 33376830 | https://www.pexels.com/photo/healthy-breakfast-with-eggs-avocado-and-salmon-33376830/ |
+| Daily protein goal, in-post (plate with grilled salmon, white rice, green beans and lemon) | 30674442 | https://www.pexels.com/photo/delicious-grilled-salmon-with-rice-and-green-beans-30674442/ |
 | Site and category share image (barbell plate) | 35469930 | https://www.pexels.com/photo/close-up-of-barbell-plate-in-modern-gym-35469930/ |
 
 Rule: every photo is used once. Stock photos are never presented as Jorge or as a client, and never as a before/after or a result.
