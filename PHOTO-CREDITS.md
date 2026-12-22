@@ -41,3 +41,6 @@ Stock photos are free to use commercially under the Pexels License (https://www.
 | Site and category share image (barbell plate) | 35469930 | https://www.pexels.com/photo/close-up-of-barbell-plate-in-modern-gym-35469930/ |
 
 Rule: every photo is used once. Stock photos are never presented as Jorge or as a client, and never as a before/after or a result.
+| Dolor muscular post (ES), cover (athlete drinking water after workout) | 9623438 | https://www.pexels.com/photo/man-drinking-water-after-workout-9623438/ |
+| Dolor muscular post (ES), in-post 1 (leg on black foam roller) | 20890281 | https://www.pexels.com/photo/woman-stretching-leg-on-black-roller-20890281/ |
+| Dolor muscular post (ES), in-post 2 (man stretching legs on gym floor) | 6295717 | https://www.pexels.com/photo/a-man-in-black-shirt-stretching-his-legs-6295717/ |
