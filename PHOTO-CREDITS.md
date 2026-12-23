@@ -44,3 +44,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | Dolor muscular post (ES), cover (athlete drinking water after workout) | 9623438 | https://www.pexels.com/photo/man-drinking-water-after-workout-9623438/ |
 | Dolor muscular post (ES), in-post 1 (leg on black foam roller) | 20890281 | https://www.pexels.com/photo/woman-stretching-leg-on-black-roller-20890281/ |
 | Dolor muscular post (ES), in-post 2 (man stretching legs on gym floor) | 6295717 | https://www.pexels.com/photo/a-man-in-black-shirt-stretching-his-legs-6295717/ |
+| Progressive overload (EN), cover + OG (focused lifter performing a barbell squat inside a rack in a gym) | 5327530 | https://www.pexels.com/photo/a-man-doing-squats-5327530/ |
+| Progressive overload (EN), in-post 1 (man loading a 20kg metal weight plate onto a barbell) | 4793225 | https://www.pexels.com/photo/man-putting-weight-on-metal-barbell-4793225/ |
+| Progressive overload (EN), in-post 2 (man pressing dumbbells on an incline bench in a gym) | 29526383 | https://www.pexels.com/photo/man-lifting-dumbbells-on-an-incline-bench-in-gym-29526383/ |
