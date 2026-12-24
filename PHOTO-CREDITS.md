@@ -47,3 +47,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | Progressive overload (EN), cover + OG (focused lifter performing a barbell squat inside a rack in a gym) | 5327530 | https://www.pexels.com/photo/a-man-doing-squats-5327530/ |
 | Progressive overload (EN), in-post 1 (man loading a 20kg metal weight plate onto a barbell) | 4793225 | https://www.pexels.com/photo/man-putting-weight-on-metal-barbell-4793225/ |
 | Progressive overload (EN), in-post 2 (man pressing dumbbells on an incline bench in a gym) | 29526383 | https://www.pexels.com/photo/man-lifting-dumbbells-on-an-incline-bench-in-gym-29526383/ |
+| Stay consistent when busy (EN), cover + OG (woman performing dumbbell curls in a dimly lit gym) | 24244667 | https://www.pexels.com/photo/woman-exercising-with-dumbbells-24244667/ |
+| Stay consistent when busy (EN), in-post 1 (woman performing single-arm dumbbell rows on a bench in a gym) | 12890887 | https://www.pexels.com/photo/woman-in-sportswear-lifting-dumbbell-inside-a-gym-12890887/ |
+| Stay consistent when busy (EN), in-post 2 (athlete performing push-ups on a gym floor) | 14623628 | https://www.pexels.com/photo/a-woman-doing-push-ups-14623628/ |
