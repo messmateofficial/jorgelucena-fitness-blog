@@ -50,3 +50,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | Stay consistent when busy (EN), cover + OG (woman performing dumbbell curls in a dimly lit gym) | 24244667 | https://www.pexels.com/photo/woman-exercising-with-dumbbells-24244667/ |
 | Stay consistent when busy (EN), in-post 1 (woman performing single-arm dumbbell rows on a bench in a gym) | 12890887 | https://www.pexels.com/photo/woman-in-sportswear-lifting-dumbbell-inside-a-gym-12890887/ |
 | Stay consistent when busy (EN), in-post 2 (athlete performing push-ups on a gym floor) | 14623628 | https://www.pexels.com/photo/a-woman-doing-push-ups-14623628/ |
+| Meal prep sencillo (ES), cover + OG (bowl with white rice, steamed broccoli, and seared beef strips) | 5836630 | https://www.pexels.com/photo/bowl-with-rice-broccoli-and-meat-5836630/ |
+| Meal prep sencillo (ES), in-post 1 (fresh vegetables sorted into meal prep containers on dark background) | 5794778 | https://www.pexels.com/photo/nutritious-fresh-vegetables-in-plastic-containers-5794778/ |
+| Meal prep sencillo (ES), in-post 2 (three glass meal prep containers with grains, lentils, and vegetables) | 1640775 | https://www.pexels.com/photo/flat-lay-photography-of-three-tray-of-foods-1640775/ |
