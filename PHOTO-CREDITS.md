@@ -53,3 +53,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | Meal prep sencillo (ES), cover + OG (bowl with white rice, steamed broccoli, and seared beef strips) | 5836630 | https://www.pexels.com/photo/bowl-with-rice-broccoli-and-meat-5836630/ |
 | Meal prep sencillo (ES), in-post 1 (fresh vegetables sorted into meal prep containers on dark background) | 5794778 | https://www.pexels.com/photo/nutritious-fresh-vegetables-in-plastic-containers-5794778/ |
 | Meal prep sencillo (ES), in-post 2 (three glass meal prep containers with grains, lentils, and vegetables) | 1640775 | https://www.pexels.com/photo/flat-lay-photography-of-three-tray-of-foods-1640775/ |
+| Track fitness progress (EN), cover + OG (focused lifter holding a loaded barbell in a squat rack) | 12890944 | https://www.pexels.com/photo/a-man-lifting-a-heavy-barbell-12890944/ |
+| Track fitness progress (EN), in-post 1 (athlete checking workout metrics on a fitness smartwatch) | 31775355 | https://www.pexels.com/photo/male-runner-checking-smartwatch-post-run-31775355/ |
+| Track fitness progress (EN), in-post 2 (personal trainer guiding client form in a gym) | 37963579 | https://www.pexels.com/photo/personal-trainer-coaching-client-in-gym-37963579/ |
