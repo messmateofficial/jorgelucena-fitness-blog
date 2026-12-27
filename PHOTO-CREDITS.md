@@ -56,3 +56,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | Track fitness progress (EN), cover + OG (focused lifter holding a loaded barbell in a squat rack) | 12890944 | https://www.pexels.com/photo/a-man-lifting-a-heavy-barbell-12890944/ |
 | Track fitness progress (EN), in-post 1 (athlete checking workout metrics on a fitness smartwatch) | 31775355 | https://www.pexels.com/photo/male-runner-checking-smartwatch-post-run-31775355/ |
 | Track fitness progress (EN), in-post 2 (personal trainer guiding client form in a gym) | 37963579 | https://www.pexels.com/photo/personal-trainer-coaching-client-in-gym-37963579/ |
+| Warm-up before a workout (EN), cover + OG (shirtless man jumping rope barefoot in a gym) | 4804342 | https://www.pexels.com/photo/a-man-exercising-with-a-jump-rope-4804342/ |
+| Warm-up before a workout (EN), in-post 1 (woman in sportswear stretching her arms overhead in a gym) | 14591569 | https://www.pexels.com/photo/woman-in-sportswear-stretching-in-gym-14591569/ |
+| Warm-up before a workout (EN), in-post 2 (woman performing a lunge with her back foot on a bench in a gym) | 38576467 | https://www.pexels.com/photo/woman-performing-lunges-in-modern-gym-setting-38576467/ |
