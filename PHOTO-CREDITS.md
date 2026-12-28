@@ -59,3 +59,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | Warm-up before a workout (EN), cover + OG (shirtless man jumping rope barefoot in a gym) | 4804342 | https://www.pexels.com/photo/a-man-exercising-with-a-jump-rope-4804342/ |
 | Warm-up before a workout (EN), in-post 1 (woman in sportswear stretching her arms overhead in a gym) | 14591569 | https://www.pexels.com/photo/woman-in-sportswear-stretching-in-gym-14591569/ |
 | Warm-up before a workout (EN), in-post 2 (woman performing a lunge with her back foot on a bench in a gym) | 38576467 | https://www.pexels.com/photo/woman-performing-lunges-in-modern-gym-setting-38576467/ |
+| Volver al gimnasio después de una pausa (ES), cover + OG (man walking on a treadmill in a gym) | 6455853 | https://www.pexels.com/photo/energetic-man-walking-on-treadmill-in-gym-6455853/ |
+| Volver al gimnasio después de una pausa (ES), in-post 1 (woman doing a bodyweight squat in a bright gym) | 18275658 | https://www.pexels.com/photo/woman-exercising-and-squatting-18275658/ |
+| Volver al gimnasio después de una pausa (ES), in-post 2 (man doing dumbbell bicep curls in a gym) | 13885345 | https://www.pexels.com/photo/man-lifting-weights-13885345/ |
