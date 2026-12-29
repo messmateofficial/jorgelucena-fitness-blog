@@ -62,3 +62,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | Volver al gimnasio después de una pausa (ES), cover + OG (man walking on a treadmill in a gym) | 6455853 | https://www.pexels.com/photo/energetic-man-walking-on-treadmill-in-gym-6455853/ |
 | Volver al gimnasio después de una pausa (ES), in-post 1 (woman doing a bodyweight squat in a bright gym) | 18275658 | https://www.pexels.com/photo/woman-exercising-and-squatting-18275658/ |
 | Volver al gimnasio después de una pausa (ES), in-post 2 (man doing dumbbell bicep curls in a gym) | 13885345 | https://www.pexels.com/photo/man-lifting-weights-13885345/ |
+| What to eat before a workout (EN), cover + OG (oatmeal bowl with avocado, banana, and toast) | 35345744 | https://www.pexels.com/photo/35345744/ |
+| What to eat before a workout (EN), in-post 1 (breakfast bowl with berries, banana, yogurt, oats, and nuts) | 4220141 | https://www.pexels.com/photo/healthy-breakfast-bowl-with-oatmeal-and-fruits-4220141/ |
+| What to eat before a workout (EN), in-post 2 (woman eating yogurt with granola and fresh berries) | 4736077 | https://www.pexels.com/photo/close-up-of-woman-eating-yogurt-with-granola-and-fruit-4736077/ |
