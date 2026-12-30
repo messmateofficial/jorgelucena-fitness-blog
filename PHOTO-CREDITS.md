@@ -65,3 +65,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | What to eat before a workout (EN), cover + OG (oatmeal bowl with avocado, banana, and toast) | 35345744 | https://www.pexels.com/photo/35345744/ |
 | What to eat before a workout (EN), in-post 1 (breakfast bowl with berries, banana, yogurt, oats, and nuts) | 4220141 | https://www.pexels.com/photo/healthy-breakfast-bowl-with-oatmeal-and-fruits-4220141/ |
 | What to eat before a workout (EN), in-post 2 (woman eating yogurt with granola and fresh berries) | 4736077 | https://www.pexels.com/photo/close-up-of-woman-eating-yogurt-with-granola-and-fruit-4736077/ |
+| New Year fitness goals (EN), cover + OG (woman performing a dumbbell lunge in a gym) | 29825236 | https://www.pexels.com/photo/female-athlete-performing-dumbbell-lunges-in-gym-29825236/ |
+| New Year fitness goals (EN), in-post 1 (woman exercising on a stationary bike) | 35975073 | https://www.pexels.com/photo/fit-woman-exercising-on-indoor-stationary-bike-35975073/ |
+| New Year fitness goals (EN), in-post 2 (man doing a battle rope workout) | 4720800 | https://www.pexels.com/photo/man-doing-battle-rope-workout-4720800/ |
