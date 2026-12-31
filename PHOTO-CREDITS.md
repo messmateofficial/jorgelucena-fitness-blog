@@ -68,3 +68,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | New Year fitness goals (EN), cover + OG (woman performing a dumbbell lunge in a gym) | 29825236 | https://www.pexels.com/photo/female-athlete-performing-dumbbell-lunges-in-gym-29825236/ |
 | New Year fitness goals (EN), in-post 1 (woman exercising on a stationary bike) | 35975073 | https://www.pexels.com/photo/fit-woman-exercising-on-indoor-stationary-bike-35975073/ |
 | New Year fitness goals (EN), in-post 2 (man doing a battle rope workout) | 4720800 | https://www.pexels.com/photo/man-doing-battle-rope-workout-4720800/ |
+| Cardio and strength training (EN), cover + OG (woman running on a treadmill in a gym) | 31914336 | https://www.pexels.com/photo/woman-running-on-treadmill-in-gym-31914336/ |
+| Cardio and strength training (EN), in-post 1 (man doing a barbell bench press) | 3837788 | https://www.pexels.com/photo/focused-strong-sportsman-pressing-barbell-while-training-in-modern-gym-3837788/ |
+| Cardio and strength training (EN), in-post 2 (woman exercising on a rowing machine) | 31818700 | https://www.pexels.com/photo/woman-exercising-on-rowing-machine-in-gym-31818700/ |
