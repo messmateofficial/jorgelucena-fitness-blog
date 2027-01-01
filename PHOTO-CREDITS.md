@@ -71,3 +71,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | Cardio and strength training (EN), cover + OG (woman running on a treadmill in a gym) | 31914336 | https://www.pexels.com/photo/woman-running-on-treadmill-in-gym-31914336/ |
 | Cardio and strength training (EN), in-post 1 (man doing a barbell bench press) | 3837788 | https://www.pexels.com/photo/focused-strong-sportsman-pressing-barbell-while-training-in-modern-gym-3837788/ |
 | Cardio and strength training (EN), in-post 2 (woman exercising on a rowing machine) | 31818700 | https://www.pexels.com/photo/woman-exercising-on-rowing-machine-in-gym-31818700/ |
+| Entrenamiento en casa sin equipo (ES), cover + OG (woman doing a bodyweight squat in her living room) | 7900681 | https://www.pexels.com/photo/a-woman-doing-squats-7900681/ |
+| Entrenamiento en casa sin equipo (ES), in-post 1 (man doing push-ups in a living room) | 23224739 | https://www.pexels.com/photo/man-exercising-push-ups-23224739/ |
+| Entrenamiento en casa sin equipo (ES), in-post 2 (man doing a lunge in a living room) | 23224745 | https://www.pexels.com/photo/man-crouching-and-stretching-23224745/ |
