@@ -74,3 +74,6 @@ Rule: every photo is used once. Stock photos are never presented as Jorge or as 
 | Entrenamiento en casa sin equipo (ES), cover + OG (woman doing a bodyweight squat in her living room) | 7900681 | https://www.pexels.com/photo/a-woman-doing-squats-7900681/ |
 | Entrenamiento en casa sin equipo (ES), in-post 1 (man doing push-ups in a living room) | 23224739 | https://www.pexels.com/photo/man-exercising-push-ups-23224739/ |
 | Entrenamiento en casa sin equipo (ES), in-post 2 (man doing a lunge in a living room) | 23224745 | https://www.pexels.com/photo/man-crouching-and-stretching-23224745/ |
+| How to find a workout partner (EN), cover + OG (man and woman doing medicine ball lunges in a gym) | 6455816 | https://www.pexels.com/photo/young-multiracial-guy-and-lady-doing-lunges-during-workout-in-gym-6455816/ |
+| How to find a workout partner (EN), in-post 1 (man and woman loading a barbell together in a gym) | 4853254 | https://www.pexels.com/photo/man-and-woman-exercise-together-with-weights-4853254/ |
+| How to find a workout partner (EN), in-post 2 (man and two women doing dumbbell lunges in a fitness studio) | 6339482 | https://www.pexels.com/photo/two-women-and-a-man-exercising-using-dumbbells-6339482/ |
